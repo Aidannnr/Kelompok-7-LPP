@@ -2,7 +2,7 @@
 
 **Game Manajemen Stok dengan Prediksi Permintaan (Simple Moving Average), Safety Stock & Reorder Point (ROP), serta Skoring Akurasi Restock**
 
-Mata kuliah: Supply Chain & Management (PPIC / Inventory Control)
+Mata kuliah: Logika Pemrograman
 
 Gudang Quest adalah game *tycoon* pabrik berbasis web. Pemain mengelola beberapa pabrik (Roti, Mainan, Baterai, atau pabrik buatan sendiri). Setiap **hari** pemain membaca riwayat permintaan, menentukan service level dan lead time, lalu memutuskan **berapa unit yang dipesan**. Pasar lalu disimulasikan (ada event acak: lonjakan atau pasar sepi). Keputusan dinilai dengan **akurasi (100% − APE)** dan **penalti stockout/overstock**. Skor menjadi koin, dan koin menaikkan **level pabrik**. Permintaan aktual otomatis masuk ke jendela SMA hari berikutnya, jadi permainan terus berlanjut.
 
