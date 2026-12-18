@@ -1,0 +1,28 @@
+{
+  "name": "gudang-quest",
+  "version": "1.0.0",
+  "description": "Gudang Quest - game tycoon pabrik & gudang: prediksi permintaan (SMA), Safety Stock, ROP, dan skoring akurasi restock",
+  "main": "app.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "seed": "node utils/seed.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-ejs-layouts": "^2.5.1",
+    "method-override": "^3.0.0",
+    "multer": "^2.0.0",
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7"
+  },
+  "allowScripts": {
+    "sqlite3@5.1.7": true
+  }
+}
